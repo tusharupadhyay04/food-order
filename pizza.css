@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    padding-left: 20px;
+    font-size: 50px;
+    font-style: italic;
+    color: rgba(2, 10, 7, 0.651);
+    margin-top: 10px;
+}
+p{
+    padding: 10px;
+    font-size: 20px;
+    color: rgba(27, 23, 23, 0.582);
+    font-weight: 100;
+}
+h3{
+    font-size: 35px;
+    color: rgba(60, 78, 25, 0.795);
+    padding-left: 20px;
+    padding-top: 40px;
+}
+.container{
+    height: 250px;
+    width: 275px;
+    background-color: pink;
+    margin-left: 30px;
+    margin-top: 20px;
+    border-radius: 50px;
+    display: inline-block;
+    justify-content: space-evenly;
+    
+}
+.image{
+    height: 250px;
+    background-size: cover;
+    border-radius: 20px;
+    
+    transition: filter 0.5s ease;
+}
+.image:hover{
+    /* cursor: pointer; */
+    /* cursor: wait; */
+    cursor: pointer;
+
+}
+.first{
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.secd{
+    margin-top: -20px;
+    color: rgb(61, 61, 65);
+    font-style: italic;
+}
+.thrd{
+    margin-top: -20px;
+    color: black;
+}
+.fort{
+    margin-top: -20px;
+    color: black;
+}
+footer{
+    background-color: #3d331dec;
+    margin-top: 10px;
+    height: 50px;
+    
+}
+footer p{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    font-size: 19px;
+}
